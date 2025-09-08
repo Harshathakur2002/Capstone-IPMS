@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IPMS Suite">
+  <test name="Regression">
+    <classes>
+     <class name="com.ipms.tests.LoginTests"/>  
+     <class name="com.ipms.tests.PolicyTests"/> 
+     <class name="com.ipms.tests.PremiumCalTest"/> 
+        <class name="com.ipms.tests.ClaimTest"/>  
+        <class name="com.ipms.tests.PaymentTest"/>   
+         <class name="com.ipms.tests.RenewTest"/>  
+           
+    </classes>
+  </test>
+</suite>

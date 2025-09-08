@@ -1,0 +1,11 @@
+com\ipms\tests\PolicyTests.class
+com\ipms\utils\ExcelUtils.class
+com\ipms\base\BaseTest.class
+com\ipms\tests\LoginTests.class
+com\ipms\base\WebDriverFactory.class
+com\ipms\pages\PoliciesPage.class
+com\ipms\utils\ExcelUtils$1.class
+com\ipms\pages\PolicyFormPage.class
+com\ipms\pages\PaymentPage.class
+com\ipms\pages\LoginPage.class
+com\ipms\utils\TestListener.class
